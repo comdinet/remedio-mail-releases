@@ -3,6 +3,15 @@
   <channel>
     <title>Remedio Mail</title>
     <item>
+      <title>Version 1.0.34</title>
+      <pubDate>Mon, 30 Nov 2026 12:06:01 GMT</pubDate>
+      <sparkle:version>227</sparkle:version>
+      <sparkle:shortVersionString>1.0.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>AI assistants: Remedio Mail now takes up to 32 assistant connections, an idle one gives way to a new one after 10 minutes, and when it is full the assistant and Settings → AI Assistants → Activity say so instead of reporting the app as off.</li></ul>]]></description>
+      <enclosure url="https://github.com/comdinet/remedio-mail-releases/releases/download/v1.0.34/RemedioMail-1.0.34.zip" type="application/octet-stream" sparkle:edSignature="UmfqgJIheRyOV6J4RPOZRHoeRK+aRGwgjoSVEgRh3OB+MHrwBZv8oUWk84FXBp2JFXNLhlxJT+ME9XxDGR8NAQ==" length="13111314"/>
+    </item>    <item>
       <title>Version 1.0.33</title>
       <pubDate>Sat, 28 Nov 2026 20:31:58 GMT</pubDate>
       <sparkle:version>226</sparkle:version>
