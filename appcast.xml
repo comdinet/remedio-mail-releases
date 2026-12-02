@@ -3,6 +3,15 @@
   <channel>
     <title>Remedio Mail</title>
     <item>
+      <title>Version 1.1.0</title>
+      <pubDate>Wed, 02 Dec 2026 16:09:26 GMT</pubDate>
+      <sparkle:version>228</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Claude just works: with Remedio Mail installed and the Claude plugin added, Claude Code and Claude Desktop are connected. No prompt, no setting to find (Claude is recognised by Anthropic's code signature).</li><li>Settings → AI Assistants is now on unless you switched it off yourself; IT can force it on or off with a profile.</li><li>If Remedio Mail isn't running, the plugin opens it in the background.</li><li>Revoking Claude in Settings → AI Assistants keeps it revoked.</li><li>Claude no longer ends up without Remedio Mail's tools when the app was busy or still starting.</li></ul>]]></description>
+      <enclosure url="https://github.com/comdinet/remedio-mail-releases/releases/download/v1.1.0/RemedioMail-1.1.0.zip" type="application/octet-stream" sparkle:edSignature="RxgjGwnh4igmziyxIqG8VbxM/AGNdyfm6qpBbn8XS56Evro749d4746LjY2cg8uGhLBloaWT01UWawb9UKHpDg==" length="13123472"/>
+    </item>    <item>
       <title>Version 1.0.34</title>
       <pubDate>Mon, 30 Nov 2026 12:06:01 GMT</pubDate>
       <sparkle:version>227</sparkle:version>
