@@ -3,6 +3,15 @@
   <channel>
     <title>Remedio Mail</title>
     <item>
+      <title>Version 1.1.1</title>
+      <pubDate>Mon, 07 Dec 2026 17:28:38 GMT</pubDate>
+      <sparkle:version>229</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Drafts open in compose: double-clicking a draft (in a conversation, an account's Drafts folder or a ⌘K result), pressing Return or the open shortcut now opens it for editing, not as a read-only message.</li><li>One window per draft: opening the same draft again, from Undo Send, Outbox or an assistant, brings back the window you already have.</li></ul>]]></description>
+      <enclosure url="https://github.com/comdinet/remedio-mail-releases/releases/download/v1.1.1/RemedioMail-1.1.1.zip" type="application/octet-stream" sparkle:edSignature="+W/UuGlqQ8E8pXhoAmo3XtMG/K277z9DHhSI0akaXIB/ZDvNErsgVvdLguUbsuKQcqx7D29yARyOjdV7osR5Dw==" length="13129627"/>
+    </item>    <item>
       <title>Version 1.1.0</title>
       <pubDate>Wed, 02 Dec 2026 16:09:26 GMT</pubDate>
       <sparkle:version>228</sparkle:version>
