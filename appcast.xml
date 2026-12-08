@@ -3,6 +3,15 @@
   <channel>
     <title>Remedio Mail</title>
     <item>
+      <title>Version 1.1.2</title>
+      <pubDate>Tue, 08 Dec 2026 13:38:39 GMT</pubDate>
+      <sparkle:version>230</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Claude and attachments: Claude can save an attachment from your mail to Downloads, and add files to a draft or remove them. You still review and send every draft yourself.</li><li>Nothing Claude writes is lost to an open draft: while a draft is open in Remedio Mail, Claude is asked to wait until you close it.</li></ul>]]></description>
+      <enclosure url="https://github.com/comdinet/remedio-mail-releases/releases/download/v1.1.2/RemedioMail-1.1.2.zip" type="application/octet-stream" sparkle:edSignature="Mhmj3d9/awMDa0zKrBs5GfQWa0MM34tzLfqEfPHPSG1RiXOrdPoVvo6wHosUw8GmNHvTkkNq22rMHUEvB3z/Aw==" length="13150642"/>
+    </item>    <item>
       <title>Version 1.1.1</title>
       <pubDate>Mon, 07 Dec 2026 17:28:38 GMT</pubDate>
       <sparkle:version>229</sparkle:version>
