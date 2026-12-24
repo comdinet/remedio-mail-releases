@@ -3,6 +3,15 @@
   <channel>
     <title>Remedio Mail</title>
     <item>
+      <title>Version 1.1.6</title>
+      <pubDate>Thu, 24 Dec 2026 23:31:44 GMT</pubDate>
+      <sparkle:version>234</sparkle:version>
+      <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Forward a calendar event: right-click it, or open it, and choose Forward&#8230;. On meetings you organize on your own calendar, people are added as guests and Google invites them. Other events go by email with the details and a calendar file.</li></ul>]]></description>
+      <enclosure url="https://github.com/comdinet/remedio-mail-releases/releases/download/v1.1.6/RemedioMail-1.1.6.zip" type="application/octet-stream" sparkle:edSignature="MepfNnh1zokB0kIt++ZDv/oUCiQCOeO8sW9Z+BbG+E7cE9q1jP9hO2emcEeMhe1u1o1zvs76wByjTDZqJiqmBg==" length="13323664"/>
+    </item>    <item>
       <title>Version 1.1.5</title>
       <pubDate>Thu, 24 Dec 2026 22:27:33 GMT</pubDate>
       <sparkle:version>233</sparkle:version>
