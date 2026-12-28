@@ -3,6 +3,15 @@
   <channel>
     <title>Remedio Mail</title>
     <item>
+      <title>Version 1.1.9</title>
+      <pubDate>Mon, 28 Dec 2026 08:46:34 GMT</pubDate>
+      <sparkle:version>238</sparkle:version>
+      <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Move people between To, Cc and Bcc by dragging, or by cut and paste: they leave the old field and keep their address.</li><li>Mail already on your Mac gets its real sender. The app checks it once in the background, newest first.</li><li>When you trash, archive, star or mark many mails, one that is already gone from Gmail no longer holds back the others.</li><li>Printing a mail no longer follows links or refreshes in it. Images print only when you allowed them.</li><li>Pointing at a link no longer redraws the mail, and closing Compose frees its memory.</li><li>HubSpot is removed, with everything the app had stored for it.</li></ul>]]></description>
+      <enclosure url="https://github.com/comdinet/remedio-mail-releases/releases/download/v1.1.9/RemedioMail-1.1.9.zip" type="application/octet-stream" sparkle:edSignature="4LHW8rSIWBT/e9gNSR1qU70KSIQrH5qrd7mGL/7t5yEpoPe69aHA/7bu4RY76EY4lCyp/owI5V+vIe46LJ4/CQ==" length="13061653"/>
+    </item>    <item>
       <title>Version 1.1.8</title>
       <pubDate>Sun, 27 Dec 2026 21:37:22 GMT</pubDate>
       <sparkle:version>237</sparkle:version>
